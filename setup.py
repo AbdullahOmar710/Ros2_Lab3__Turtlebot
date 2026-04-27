@@ -13,14 +13,16 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Rafael Papallas',
-    maintainer_email='r.papallas@leeds.ac.uk',
+    maintainer='rafael',
+    maintainer_email='rafael@todo.todo',
     description='TODO: Package description',
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'firstwalk = lab3.firstwalk:main',
+            'exercise1 = lab3.exercise1:main',
+            'exercise2 = lab3.exercise2:main',
         ],
     },
 )
